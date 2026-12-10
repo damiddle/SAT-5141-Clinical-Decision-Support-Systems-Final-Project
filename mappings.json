@@ -1,0 +1,28 @@
+{
+  "lab_items": {
+    "glucose": [50809, 50931, 52027, 52569],
+    "creatinine": [50912, 52546],
+    "bun": [51006, 52647],
+    "potassium": [50822, 50971, 52452, 52610],
+    "bicarbonate": [50882]
+  },
+  "chart_items": {
+    "glucose": [220621, 225664, 226537],
+    "heart_rate": [220045],
+    "map": [220052, 220181],
+    "spo2": [220277]
+  },
+  "input_insulin_itemids": [
+    223257,
+    223258,
+    223259,
+    223260,
+    223261,
+    223262,
+    229299,
+    229619
+  ],
+  "emar_insulin_name_pattern": "(?i)\\binsulin\\b",
+  "glucose_min_mg_dl": 20,
+  "glucose_max_mg_dl": 1000
+}
