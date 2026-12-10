@@ -4,7 +4,7 @@ Can an hourly review of the electronic health record identify an insulin-treated
 
 The final random forest achieved **AUROC 0.8141** and **average precision 0.0962**. At the screening cutoff, it detected **78.65%** of positive test windows and flagged **30.98 of every 100** eligible windows. Only **5.08%** of flagged windows contained a subsequent low. The model ranked windows by risk, but its raw scores systematically exceeded observed event frequencies.
 
-[Project notebook here]() · [Presentation slides (PDF) here]()
+[Project notebook here](6_hour_hypoglycemia_prediction.ipynb) · [Presentation slides (PDF) here]()
 
 ## Cohort and Outcome
 
@@ -84,7 +84,7 @@ In a 20,000-window validation sample, shuffling latest glucose reduced AP by **0
 4. Resume at mapping validation and run through section 7. Outputs default to `runs/submission_v1/`. Source extraction reads large files in chunks. Event indexing and model fitting on the full cohort still require substantial memory.
 
 ```bash
-python -m pip install jupyterlab ipykernel numpy==2.3.5 pandas==2.2.3 scipy==1.17.0 matplotlib==3.10.8 seaborn==0.13.2 scikit-learn==1.8.0
+python -m pip install jupyterlab ipykernel numpy pandas scipy matplotlib seaborn scikit-learn
 python -m jupyterlab 6_hour_hypoglycemia_prediction.ipynb
 ```
 
