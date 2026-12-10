@@ -4,7 +4,7 @@ Can an hourly review of the electronic health record identify an insulin-treated
 
 The final random forest achieved **AUROC 0.8141** and **average precision 0.0962**. At the screening cutoff, it detected **78.65%** of positive test windows and flagged **30.98 of every 100** eligible windows. Only **5.08%** of flagged windows contained a subsequent low. The model ranked windows by risk, but its raw scores systematically exceeded observed event frequencies.
 
-[Project notebook](6_hour_hypoglycemia_prediction.ipynb) · [Presentation slides (PDF)](Predicting Six-Hour Hypoglycemia Risk in Insulin-Treated ICU Patients.pdf)
+[Project notebook](6_hour_hypoglycemia_prediction.ipynb) · [Presentation slides (PDF)](predicting_six-hour_hypoglycemia_risk_in_insulin_treated_ICU_patients.pdf)
 
 ## Cohort and Outcome
 
