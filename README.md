@@ -2,9 +2,11 @@
 
 Can an hourly review of the electronic health record identify an insulin-treated adult ICU patient whose glucose will fall below 70 mg/dL in the next six hours? This retrospective MIMIC-IV v3.1 project compares three models for an early-warning alert. Each prediction represents one eligible hour in one ICU stay. The outcome is a **documented** low glucose during follow-up.
 
+**Note:** The [MIMIC-IV](https://physionet.org/content/mimiciv/3.1/) dataset is a credentialed access only dataset from PhysioNet, and actual data is not included in this submission. Proper authorization and training is needed to obtain this data.
+
 The final random forest achieved **AUROC 0.8141** and **average precision 0.0962**. At the screening cutoff, it detected **78.65%** of positive test windows and flagged **30.98 of every 100** eligible windows. Only **5.08%** of flagged windows contained a subsequent low. The model ranked windows by risk, but its raw scores systematically exceeded observed event frequencies.
 
-[Project notebook](6_hour_hypoglycemia_prediction.ipynb) · [Presentation slides (PDF)](predicting_six-hour_hypoglycemia_risk_in_insulin_treated_ICU_patients.pdf)
+[Project notebook](6_hour_hypoglycemia_prediction.ipynb) · [Presentation slides (PDF)](predicting_six-hour_hypoglycemia_risk_in_insulin_treated_ICU_patients.pdf) · [Presentation (Recording)](predicting_six-hour_hypoglycemia_risk_in_insulin_treated_ICU_patients.mp4)
 
 ## Cohort and Outcome
 
